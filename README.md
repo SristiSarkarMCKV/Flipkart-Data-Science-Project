@@ -54,6 +54,7 @@ A Pearson correlation matrix evaluates linear relationships between the engineer
   * `order_to_issue_days` (+0.0705): Issues reported further out from the order date show a minor positive correlation.
 * **Negligible Linear Impact:** Temporal features (`issue_hour`: 0.0212, `issue_dayofweek`: 0.0002, `is_weekend`: -0.0094) show virtually no linear correlation with CSAT on their own.
 <img width="486" height="393" alt="image" src="https://github.com/user-attachments/assets/cd69792c-e7a4-4d05-9ed9-8dea4f7088b0" />
+
 ## 5. Train-Test Split & Preprocessing Pipeline
 
 * **Target & Split:** Separates `CSAT Score` as `y` and performs an 80/20 stratified train-test split (`test_size=0.2`, `stratify=y`).
@@ -94,7 +95,6 @@ A Pearson correlation matrix evaluates linear relationships between the engineer
   | `RandomForest` | 0.3454 | 0.2314 | 0.3962 | 0.6225 | 0.3454 |
   | `HistGradientBoosting` | 0.7020 | 0.2105 | 0.6014 | 0.5623 | 0.7020 |
   | `RandomForest_Tuned` | 0.4118 | 0.2464 | 0.4677 | 0.6043 | 0.4118 |
-<img width="428" height="120" alt="image" src="https://github.com/user-attachments/assets/a6c31e3b-4149-4153-b8f2-5a470f60c9b7" />
 
 * **Classification Report & Confusion Matrix (`RandomForest_Tuned`):**
 
