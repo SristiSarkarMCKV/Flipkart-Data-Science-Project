@@ -53,3 +53,4 @@ A Pearson correlation matrix evaluates linear relationships between the engineer
   * `connected_handling_time` (+0.1012): Longer active handling times show a slight positive correlation (though this column is 99.72% missing).
   * `order_to_issue_days` (+0.0705): Issues reported further out from the order date show a minor positive correlation.
 * **Negligible Linear Impact:** Temporal features (`issue_hour`: 0.0212, `issue_dayofweek`: 0.0002, `is_weekend`: -0.0094) show virtually no linear correlation with CSAT on their own.
+<img width="486" height="393" alt="image" src="https://github.com/user-attachments/assets/cd69792c-e7a4-4d05-9ed9-8dea4f7088b0" />
