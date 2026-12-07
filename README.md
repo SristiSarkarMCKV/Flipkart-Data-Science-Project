@@ -28,6 +28,7 @@ This repository contains a Jupyter Notebook implementing an end-to-end machine l
   * `Customer Remarks`: 66.54% missing (57,165 rows)
   * `Order_id`: 21.22% missing (18,232 rows)
 * **Channel Performance:** Visualizations compare overall CSAT counts alongside mean CSAT scores across support channels (`Outcall`, `Inbound`, and `Email`), showing that `Outcall` and `Inbound` achieve noticeably higher average satisfaction (~4.2–4.3) than `Email` (~3.9).
+<img width="715" height="494" alt="image" src="https://github.com/user-attachments/assets/2938d4db-9569-4404-ad57-0c6f650e7056" />
 
 ## 3. Data Cleaning & Feature Engineering
 To prevent target leakage and prepare raw fields for modeling, the `engineer_features` function applies the following transformations:
